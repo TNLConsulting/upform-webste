@@ -3,48 +3,46 @@ import { motion } from "framer-motion";
 
 const schedule = [
   {
-    day: "Dinsdag",
+    day: "Woensdag",
     slots: [
-      { time: "09u30 – 10u20", instructor: "Karolina" },
-      { time: "10u30 – 11u20", instructor: "Karolina" },
-      { time: "11u30 – 12u20", instructor: "Karolina" },
-      { time: "12u30 – 13u20", instructor: "Karolina" },
-      { time: "18u15 – 19u05", instructor: "Anaëlle" },
-      { time: "19u15 – 20u05", instructor: "Anaëlle" },
-      { time: "20u15 – 21u05", instructor: "Anaëlle" },
+      { time: "07u00 – 07u50", instructor: "Karolina" },
+      { time: "09u00 – 09u50", instructor: "Karolina" },
+      { time: "10u00 – 10u50", instructor: "Karolina" },
+      { time: "11u00 – 11u50", instructor: "Karolina" },
     ],
   },
   {
-    day: "Woensdag",
+    day: "Dinsdag",
     slots: [
-      { time: "09u30 – 10u20", instructor: "Karolina" },
-      { time: "10u30 – 11u20", instructor: "Karolina" },
-      { time: "11u30 – 12u20", instructor: "Karolina" },
+      { time: "09u00 – 09u50", instructor: "Karolina" },
+      { time: "10u00 – 10u50", instructor: "Karolina" },
+      { time: "11u00 – 11u50", instructor: "Karolina" },
+      { time: "12u00 – 12u50", instructor: "Karolina" },
+      { time: "18u00 – 18u50", instructor: "Anaëlle" },
+      { time: "19u00 – 19u50", instructor: "Anaëlle" },
+      { time: "20u00 – 20u50", instructor: "Anaëlle" },
     ],
   },
   {
     day: "Donderdag",
     slots: [
-      { time: "18u15 – 19u05", instructor: "Sanaa" },
-      { time: "19u15 – 20u05", instructor: "Sanaa" },
-      { time: "20u15 – 21u05", instructor: "Sanaa" },
+      { time: "18u00 – 18u50", instructor: "Sanaa" },
+      { time: "19u00 – 19u50", instructor: "Sanaa" },
+      { time: "20u00 – 20u50", instructor: "Sanaa" },
     ],
   },
   {
     day: "Vrijdag",
     slots: [
-      { time: "12u30 – 13u20", instructor: "Karolina" },
-      { time: "13u30 – 14u20", instructor: "Karolina" },
-      { time: "14u30 – 15u20", instructor: "Karolina" },
-      { time: "15u30 – 16u20", instructor: "Karolina" },
+      { time: "10u00 – 10u50", instructor: "Sanaa" },
     ],
   },
   {
     day: "Zaterdag",
     slots: [
-      { time: "09u15 – 10u05", instructor: "Sanaa" },
-      { time: "10u15 – 11u05", instructor: "Sanaa" },
-      { time: "11u15 – 12u05", instructor: "Sanaa" },
+      { time: "09u00 – 09u50", instructor: "Anaëlle" },
+      { time: "10u00 – 10u50", instructor: "Anaëlle" },
+      { time: "11u00 – 11u50", instructor: "Anaëlle" },
     ],
   },
   {
